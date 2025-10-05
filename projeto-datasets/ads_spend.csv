@@ -1,4 +1,4 @@
-date,channel,campaign,spend_brl,clicks
+timestamp,channel,campaign,spend_brl,clicks
 2025-09-01,google_ads,brand_search,603.89,104
 2025-09-01,google_ads,remarketing,277.26,239
 2025-09-01,google_ads,prospecting,645.29,157
